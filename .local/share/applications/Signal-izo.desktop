@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Osu!
+Exec=/home/izo/Programs/signal-desktop.AppImage
+Icon=/home/izo/.icons/applications/signal.png
+Type=Application
+Categories=Messenger
